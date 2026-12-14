@@ -119,11 +119,6 @@ Apply least-privilege NSG rules so traffic flows Internet → public entry point
 ![DB NSG Rules](screenshots/azure-book-review-db-nsg.png)
 ---
 
-#### Screenshot 7 — Key Vault or approved secret-management configuration (without displaying secret values)
-
-Add your screenshot here.
-
----
 
 # Task 4 — Deploy the Presentation (Web) Tier
 
@@ -167,10 +162,7 @@ Deploy the Book Review App backend privately in the application subnet, configur
 
 ---
 
-#### Screenshot 12 — Internal health-check or API response (without exposing secrets)
-
-Add your screenshot here.
-
+#### Internal health-check or API response (without exposing secrets)
 ---
 
 # Task 6 — Deploy the ManScaged Database Tier
@@ -190,12 +182,6 @@ Create a private Azure managed database (public access disabled), with availabil
 #### Screenshot 14 — Availability, backup, and retention configuration
 
 ![Azure Availability Backup and Retention](screenshots/azure-book-review-availability-backup-and-retention.png)
-
----
-
-#### Screenshot 15 — Successful schema or connectivity verification (without exposing credentials)
-
-![Schema]
 
 ---
 
@@ -240,8 +226,6 @@ Confirm the Book Review App works end to end through the public endpoint, with a
 ---
 
 #### Screenshot 20 — Proof of successful database-backed read and write operations
-
-Add your screenshot here.
 
 ---
 
