@@ -134,7 +134,7 @@ Week 07 → Azure Cloud
 | 02 | Agentic AI with Claude Code | ⏳ Pending | ⏳ Pending | — | — |
 | 03 | Linux & Bash for DevOps | ✅ Completed | ⏳ ✅ Completed | https://lnkd.in/p/dJDjfHBQ | https://medium.com/@galozmoha2/from-linux-commands-to-automation-my-bash-scripting-milestone-613a84ca34db |
 | 04 | Git & GitHub | ✅ Completed | ⏳ ✅ Completed |https://lnkd.in/p/ek7qk4KX |https://medium.com/@galozmoha2/git-branching-feature-workflow-a-practical-devops-learning-experience-05674b665652 |
-| 05 | DevOps Lifecycle & Agile | ✅ Completed| ✅ Completed| https://lnkd.in/p/erE5c6rw | — |
+| 05 | DevOps Lifecycle & Agile | ✅ Completed| ✅ Completed| https://lnkd.in/p/erE5c6rw | https://medium.com/@galozmoha2/managing-the-devops-lifecycle-with-jira-scrum-git-aws-ec2-a822dc31fc24 |
 | 06 | AWS Cloud | ✅ Completed | ✅ Completed | https://lnkd.in/p/exP87kgS | https://medium.com/@galozmoha2/deploying-a-three-tier-book-review-application-on-aws-my-cloud-capstone-journey-a472c99683a2 |
 | 07 | Azure Cloud | ✅ Completed | ✅ Completed | https://lnkd.in/p/ew6AaEg9 | https://medium.com/@galozmoha2/deploying-epicbook-on-microsoft-azure-with-a-private-azure-database-for-mysql-b7fb04613f40 |
 | 08 | Terraform |  ✅ Completed | ✅ Completed | https://lnkd.in/p/ev5iw2GQ | https://medium.com/@galozmoha2/deploying-a-react-application-on-microsoft-azure-using-terraform-0adf4308f9fa |
