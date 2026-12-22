@@ -466,7 +466,7 @@ Write the post in your own words and include at least one deployment screenshot 
 
 Add a screenshot of the published LinkedIn post showing the post and at least one deployment image or other proof.
 
-1[Linkedin](screenshots/epic-book-linkedin-post.png)
+![Linkedin](screenshots/epic-book-linkedin-post.png)
 
 ## LinkedIn Post URL
 
