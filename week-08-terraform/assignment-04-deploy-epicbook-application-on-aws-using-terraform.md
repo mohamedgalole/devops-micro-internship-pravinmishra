@@ -80,7 +80,7 @@ terraform-aws-epicbook/
 
 Add a screenshot of the VS Code Explorer showing the complete root project and the `network`, `ec2`, and `rds` module directory structure.
 
-Add your screenshot here.
+![Epic Book Root Project Structure](screenshots/epic-book-root-project-structure.png)
 
 ---
 
@@ -109,7 +109,7 @@ The network module must include:
 
 Add a screenshot of VS Code showing the VPC, public subnet, and two private database subnet configurations.
 
-Add your screenshot here.
+![Epic Book VPC and Subnets](screenshots/epic-book-vpc-and-subnets.png)
 
 ---
 
@@ -117,7 +117,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the Internet Gateway, public route table, and route table association.
 
-Add your screenshot here.
+![Internet Gateway/Public Routing](screenshots/epic-book-igw-and-rt.png)
 
 ---
 
@@ -125,7 +125,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the EC2 and RDS Security Groups, including MySQL access from the EC2 Security Group only.
 
-Add your screenshot here.
+![EC2 and RDS Security Groups](screenshots/epic-book-ec2-rds-sg.png)
 
 ---
 
@@ -133,7 +133,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the network module outputs.
 
-Add your screenshot here.
+![Network Modules Output](screenshots/epic-book-network-modules-outputs.png)
 
 ---
 
@@ -161,7 +161,7 @@ The `user_data.sh` script must install the required software without storing dat
 
 Add a screenshot of VS Code showing the EC2 resource and `user_data` configuration.
 
-Add your screenshot here.
+![EC2 Resource](screenshots/epic-book-ec2-resource.png)
 
 ---
 
@@ -171,7 +171,7 @@ Add a screenshot of VS Code showing `user_data.sh`.
 
 Ensure that no credentials, passwords, private keys, access tokens, or application secrets are visible.
 
-Add your screenshot here.
+![User Data](screenshots/epic-book-user-data-script-config.png)
 
 ---
 
@@ -179,8 +179,8 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the EC2 module variables and outputs.
 
-Add your screenshot here.
-
+![EC2 Variables](screenshots/epic-book-ec2-variables.png)
+![EC2 Outputs](screenshots/epic-book-ec2-outputs.png)
 ---
 
 # Task 4 — Build the Amazon RDS Module
@@ -205,7 +205,7 @@ The RDS module must include:
 
 Add a screenshot of VS Code showing the DB subnet group and RDS MySQL configuration.
 
-Add your screenshot here.
+![RDS MySQL Subnet Group](screenshots/epic-book-rds-mysql-subnet-group.png)
 
 ---
 
@@ -215,7 +215,8 @@ Add a screenshot of VS Code showing `publicly_accessible = false`, the RDS Secur
 
 Ensure that the database password and other sensitive values are hidden.
 
-Add your screenshot here.
+![Private RDS](screenshots/epic-book-private-rds.png)
+![Sensitive Variables](screenshots/epic-book-sensitive-variables.png)
 
 ---
 
@@ -223,7 +224,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the RDS endpoint output.
 
-Add your screenshot here.
+![RDS Endpoint](screenshots/epic-book-rds-endpoint-output.png)
 
 ---
 
@@ -239,7 +240,7 @@ Use the root Terraform configuration to call the Network, EC2, and RDS modules a
 
 Add a screenshot of VS Code showing the root `main.tf` with the Network, EC2, and RDS module blocks.
 
-Add your screenshot here.
+![Root Module Blocks](screenshots/epic-book-root-module-blocks.png)
 
 ---
 
@@ -247,7 +248,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing values passed from the Network module to the EC2 and RDS modules.
 
-Add your screenshot here.
+![Root Module Blocks](screenshots/epic-book-root-module-blocks.png)
 
 ---
 
@@ -255,7 +256,7 @@ Add your screenshot here.
 
 Add a screenshot of VS Code showing the root EC2 public IP and RDS endpoint outputs.
 
-Add your screenshot here.
+![Root Outputs](screenshots/epic-book-root-outputs.png)
 
 ---
 
@@ -271,7 +272,7 @@ Initialize the modular Terraform project, validate the configuration, review the
 
 Add a screenshot of the terminal showing successful `terraform init` output.
 
-Add your screenshot here.
+![Terraform initialization](screenshots/epic-book-terraform-initialize.png)
 
 ---
 
@@ -279,7 +280,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing successful `terraform validate` output.
 
-Add your screenshot here.
+![Terraform Validate](screenshots/epic-book-terraform-validate.png)
 
 ---
 
@@ -287,7 +288,7 @@ Add your screenshot here.
 
 Add a screenshot showing the Terraform plan summary and proposed resources.
 
-Add your screenshot here.
+![Terraform Plan](screenshots/epic-book-terraform-plan.png)
 
 ---
 
@@ -295,7 +296,7 @@ Add your screenshot here.
 
 Add a screenshot showing successful `terraform apply` completion.
 
-Add your screenshot here.
+![Terraform Apply](screenshots/epic-book-terraform-apply.png)
 
 ---
 
@@ -303,7 +304,7 @@ Add your screenshot here.
 
 Add a screenshot showing the EC2 public IP and RDS endpoint returned by `terraform output`.
 
-Add your screenshot here.
+![Terraformoutput](screenshots/epic-book-terraform-output.png)
 
 ---
 
@@ -319,7 +320,7 @@ Verify that the EC2 and RDS resources were successfully provisioned and confirm 
 
 Add a screenshot of AWS CLI showing the EC2 instance running.
 
-Add your screenshot here.
+![EC2 Running](screenshots/epic-book-ec2-running.png)
 
 ---
 
@@ -327,7 +328,7 @@ Add your screenshot here.
 
 Add a screenshot of AWS CLI showing that RDS is available and not publicly accessible.
 
-Add your screenshot here.
+![Private RDS](screenshots/epic-book-private-rds-available.png)
 
 ---
 
@@ -335,7 +336,7 @@ Add your screenshot here.
 
 Add a screenshot of the EC2 terminal showing the required software version checks and the active Nginx service.
 
-Add your screenshot here.
+![Software Version Checks](screenshots/epic-book-software-versions-checks.png)
 
 ---
 
@@ -353,7 +354,7 @@ Add a screenshot of the terminal showing a successful connection from EC2 to Ama
 
 Ensure that the database password is not visible.
 
-Add your screenshot here.
+![RDS Connection](screenshots/epic-book-rds-connection.png)
 
 ---
 
@@ -361,7 +362,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing the EpicBook tables and imported data.
 
-Add your screenshot here.
+![Imported Data](screenshots/epic-book-imported-data.png)
 
 ---
 
@@ -377,7 +378,7 @@ Install EpicBook dependencies, configure the application to use Amazon RDS, conf
 
 Add a screenshot of the terminal showing successful dependency installation and the `node_modules` directory.
 
-Add your screenshot here.
+![Dependencies and Node Modules](screenshots/epic-book-dependencies-and-node-modules.png)
 
 ---
 
@@ -385,7 +386,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing a successful Nginx configuration test and active service status.
 
-Add your screenshot here.
+![Nginx Configuration and Service](screenshots/epic-book-nginx-config-and-status.png)
 
 ---
 
@@ -393,7 +394,7 @@ Add your screenshot here.
 
 Add a screenshot of the terminal showing EpicBook running or listening on port `8080`.
 
-Add your screenshot here.
+![Epic Book on port 8080](screenshots/epic-book-on-port-8080.png)
 
 ---
 
@@ -405,7 +406,7 @@ Verify that EpicBook, EC2, Nginx, and Amazon RDS work together successfully.
 
 ## EC2 Public IP URL
 
-**EC2 Public IP URL:** Add the working EpicBook EC2 public IP URL here
+**EC2 Public IP URL:** http://44.193.16.106/
 
 ## Evidence
 
@@ -413,7 +414,7 @@ Verify that EpicBook, EC2, Nginx, and Amazon RDS work together successfully.
 
 Add a screenshot of the browser showing EpicBook using the EC2 public IP.
 
-Add your screenshot here.
+![Epic Book On Browser](screenshots/epic-book-on-browser-through-public-ip.png)
 
 ---
 
@@ -421,7 +422,7 @@ Add your screenshot here.
 
 Add a screenshot of the browser showing a successful cart or checkout action.
 
-Add your screenshot here.
+![Checkout Action](screenshots/epic-book-check-out-action-successful.png)
 
 ---
 
@@ -431,7 +432,7 @@ Add a screenshot of the terminal showing the corresponding RDS database record c
 
 Ensure that database credentials and other sensitive values are not visible.
 
-Add your screenshot here.
+![RDS Records](screenshots/epic-book-rds-records.png)
 
 ---
 
@@ -447,7 +448,7 @@ Remove all AWS resources created by the modular Terraform configuration.
 
 Add a screenshot of the terminal showing successful `terraform destroy` completion.
 
-Add your screenshot here.
+![Terraform Destroy](screenshots/epic-book-terraform-destroy.png)
 
 ---
 
@@ -465,11 +466,11 @@ Write the post in your own words and include at least one deployment screenshot 
 
 Add a screenshot of the published LinkedIn post showing the post and at least one deployment image or other proof.
 
-Add your screenshot here.
+1[Linkedin](screenshots/epic-book-linkedin-post.png)
 
 ## LinkedIn Post URL
 
-**LinkedIn Post URL:** Add your LinkedIn post URL here
+**LinkedIn Post URL:** https://lnkd.in/p/eMP6gPS2
 
 ---
 
